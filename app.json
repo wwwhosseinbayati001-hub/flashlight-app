@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "چراغ قوه",
+    "slug": "flashlight-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#111111"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.flashlightapp",
+      "infoPlist": {
+        "NSCameraUsageDescription": "برای روشن کردن چراغ قوه به دوربین نیاز است."
+      }
+    },
+    "android": {
+      "package": "com.example.flashlightapp",
+      "permissions": ["CAMERA", "FLASHLIGHT"],
+      "adaptiveIcon": {
+        "backgroundColor": "#111111"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
